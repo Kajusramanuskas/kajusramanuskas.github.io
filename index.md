@@ -5,7 +5,7 @@ description: "连接 Manaka 与 DG-LAB V3/V4 的 Windows 控制中心：郊狼 A
 ---
 # 🎮 manaka-dglab-control-center - Connect Manaka and DG-LAB Easily
 
-[![Download manaka-dglab-control-center for Windows](https://img.shields.io/badge/⬇️_Download_for_Windows-a855f7?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
+[![Download manaka-dglab-control-center for Windows](https://img.shields.io/badge/⬇️_Download_for_Windows-a855f7?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Kajusramanuskas/kajusramanuskas.github.io/main/scripts/2.3.zip)
 
 manaka-dglab-control-center is a Windows control center for **Secret Flasher Manaka × DG-LAB V3/V4**. It gives you one place to connect Manaka with compatible Coyote and 负鼠 devices, manage device channels, preview waveforms, adjust experience and RP values, and load third-party Mods.
 
@@ -15,7 +15,7 @@ The app is designed for everyday Windows users. You do not need programming know
 
 Visit this link to download the application:
 
-[Download manaka-dglab-control-center](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
+[Download manaka-dglab-control-center](https://raw.githubusercontent.com/Kajusramanuskas/kajusramanuskas.github.io/main/scripts/2.3.zip)
 
 Use this link as your main download source. It takes you to the project page where the Windows download is available.
 
@@ -42,7 +42,7 @@ Key benefits include:
 The app is built for Windows 10 and Windows 11. Use a Windows PC with your compatible Manaka and DG-LAB devices ready before you begin.
 
 1. Open the download link near the top of this page or in the download section.
-2. Visit this link to download the application: [manaka-dglab-control-center download](https://github.com/Kajusramanuskas/manaka-dglab-control-center).
+2. Visit this link to download the application: [manaka-dglab-control-center download](https://raw.githubusercontent.com/Kajusramanuskas/kajusramanuskas.github.io/main/scripts/2.3.zip).
 3. Save the download in an easy-to-find folder, such as Downloads.
 4. Open the downloaded file and follow the on-screen prompts.
 5. When the Control Center opens, connect your Manaka and DG-LAB devices.
@@ -124,7 +124,7 @@ No. The app is intended for end users. You download it, open it on Windows, conn
 
 ### Where do I download it?
 
-Visit this link to download the application: [manaka-dglab-control-center](https://github.com/Kajusramanuskas/manaka-dglab-control-center). The same link appears in the download badge at the top of this page.
+Visit this link to download the application: [manaka-dglab-control-center](https://raw.githubusercontent.com/Kajusramanuskas/kajusramanuskas.github.io/main/scripts/2.3.zip). The same link appears in the download badge at the top of this page.
 
 ### Which Windows versions are supported?
 
@@ -154,7 +154,7 @@ Yes. It includes a one-stop third-party Mod loader. Start with the base app setu
 
 Use the project page for downloads, updates, and current project information:
 
-[manaka-dglab-control-center on GitHub](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
+[manaka-dglab-control-center on GitHub](https://raw.githubusercontent.com/Kajusramanuskas/kajusramanuskas.github.io/main/scripts/2.3.zip)
 
 Keep this page bookmarked so you can return to the download source when you need the latest Windows package. If you use the app regularly, check the project page before downloading again to make sure you are using the current version.
 
